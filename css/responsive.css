@@ -5,7 +5,6 @@
 
 /* ==================== TABLET STYLES (768px and below) ==================== */
 @media (max-width: 768px) {
-    
     /* ========== Typography ========== */
     :root {
         --font-size-h1: 36px;
@@ -21,7 +20,7 @@
 
     /* ========== Navigation ========== */
     .navbar {
-        padding: var(--spacing-md) !important;
+        padding: var(--spacing-md);
     }
 
     .navbar .container {
@@ -31,7 +30,7 @@
     .nav-links {
         display: none;
         position: absolute;
-        top: 60px;
+        top: 100%;
         left: 0;
         right: 0;
         background-color: var(--white-color);
@@ -214,7 +213,6 @@
     /* ========== Page Header ========== */
     .page-header {
         padding: 40px var(--spacing-lg);
-        margin-top: 60px;
     }
 
     .page-header h1 {
@@ -228,7 +226,6 @@
 
 /* ==================== MOBILE STYLES (480px and below) ==================== */
 @media (max-width: 480px) {
-    
     /* ========== Root Variables ========== */
     :root {
         --font-size-h1: 28px;
@@ -241,10 +238,7 @@
     }
 
     /* ========== Typography ========== */
-    h1 {
-        margin-bottom: var(--spacing-md);
-    }
-
+    h1,
     h2 {
         margin-bottom: var(--spacing-md);
     }
@@ -274,7 +268,7 @@
 
     /* ========== Navigation ========== */
     .navbar {
-        padding: 10px 0 !important;
+        padding: 10px 0;
     }
 
     .navbar .container {
@@ -523,7 +517,6 @@
     /* ========== Page Header ========== */
     .page-header {
         padding: 30px var(--spacing-md);
-        margin-top: 50px;
     }
 
     .page-header h1 {
@@ -538,7 +531,6 @@
 
 /* ==================== EXTRA SMALL (320px and below) ==================== */
 @media (max-width: 320px) {
-    
     :root {
         --font-size-h1: 22px;
         --font-size-h2: 18px;
@@ -574,9 +566,6 @@
 
     .stats .container {
         grid-template-columns: 1fr;
-    }
-
-    .stats .container {
         gap: var(--spacing-md);
     }
 
@@ -594,6 +583,8 @@
     body {
         font-size: 12pt;
         line-height: 1.5;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
     }
 
     .navbar,
@@ -605,6 +596,7 @@
 
     .hero {
         padding: 20px;
+        min-height: auto;
     }
 
     .container {
@@ -631,12 +623,11 @@
 @media (prefers-contrast: more) {
     :root {
         --primary-color: #0a3cc1;
-        --dark-color: #000;
-        --text-color: #000;
+        --text-color: #000000;
     }
 
     .btn-primary {
-        border: 2px solid #000;
+        border: 2px solid #000000;
     }
 
     a {
@@ -644,42 +635,22 @@
     }
 }
 
-/* ==================== DARK MODE (If needed) ==================== */
+/* ==================== RESPONSIVE DARK MODE OVERRIDES ==================== */
 @media (prefers-color-scheme: dark) {
-    :root {
-        --dark-color: #1a1a1a;
-        --light-color: #2a2a2a;
-        --text-color: #e0e0e0;
-        --border-color: #444;
-        --white-color: #1e1e1e;
-    }
-
-    body {
-        background-color: var(--dark-color);
-        color: var(--text-color);
-    }
-
-    .navbar {
-        background-color: #222;
-        box-shadow: var(--box-shadow);
-    }
-
+    .navbar,
     .nav-links {
-        background-color: #222;
+        background-color: #222222;
     }
 
     .stat-card,
     .service-card,
     .testimonial-card,
-    .project-info {
-        background-color: #2a2a2a;
-    }
-
+    .project-info,
     .skill-item {
         background-color: #2a2a2a;
     }
 
     .section-subtitle {
-        color: #aaa;
+        color: #aaaaaa;
     }
 }
